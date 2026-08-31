@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 3 | CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">ICT Learn</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="lesson1.html">Lesson 1</a>
+            <a href="lesson2.html">Lesson 2</a>
+            <a href="lesson3.html" class="active">Lesson 3</a>
+            <a href="activities.html">Activities</a>
+            <a href="resources.html">Resources</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<div class="page-title">
+    <span>LESSON 03</span>
+    <h1>CSS Fundamentals</h1>
+    <p>
+        Learn how CSS makes webpages attractive and responsive.
+    </p>
+</div>
+
+<div class="lesson-container">
+
+    <div class="lesson-card">
+        <h2>🎨 What is CSS?</h2>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It controls the appearance and layout of HTML elements.
+        </p>
+
+        <p>
+            CSS can change colors, fonts, backgrounds, spacing,
+            borders, and many other visual properties.
+        </p>
+    </div>
+
+    <div class="lesson-card">
+        <h2>🌈 Colors</h2>
+
+        <p>
+            CSS can change the color of text and backgrounds.
+        </p>
+
+        <div class="code-box">
+<pre>body {
+    background: #f5f7ff;
+}
+
+h1 {
+    color: #6256e8;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>🔤 Fonts</h2>
+
+        <p>
+            The font-family property changes the typeface used
+            by text.
+        </p>
+
+        <div class="code-box">
+<pre>body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 32px;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>🟪 Backgrounds</h2>
+
+        <div class="code-box">
+<pre>.card {
+    background: white;
+}
+
+.hero {
+    background: purple;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>⭕ Borders</h2>
+
+        <div class="code-box">
+<pre>.card {
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>📏 Spacing</h2>
+
+        <p>
+            Margin creates space outside an element, while padding
+            creates space inside an element.
+        </p>
+
+        <div class="code-box">
+<pre>.card {
+    margin: 20px;
+    padding: 25px;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>📐 Layouts</h2>
+
+        <p>
+            CSS Grid and Flexbox can organize elements into
+            responsive layouts.
+        </p>
+
+        <div class="code-box">
+<pre>.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 20px;
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-card">
+        <h2>✨ Hover Effects</h2>
+
+        <p>
+            The hover pseudo-class allows an element to change
+            when the user points at it.
+        </p>
+
+        <div class="code-box">
+<pre>.card:hover {
+    transform: translateY(-5px);
+}</pre>
+        </div>
+    </div>
+
+    <div class="lesson-navigation">
+        <a href="lesson2.html" class="btn btn-secondary">
+            ← Previous
+        </a>
+
+        <a href="activities.html" class="btn btn-primary">
+            Activities →
+        </a>
+    </div>
+
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 ICT Learn • Lesson 3</p>
+</footer>
+
+</body>
+</html>
